@@ -1,5 +1,5 @@
 # Inventory Management System
-
+[![Continuous Integration](https://github.com/azakee7-create/inventory-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/azakee7-create/inventory-management-system/actions/workflows/ci.yml)
 A Python-based command-line application for managing product
 inventory, tracking stock levels, and calculating inventory value.
 
